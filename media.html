@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" rel="stylesheet">
+<title>todayimsadlikethesky</title><link rel="icon" href="deskwebp/ha.webp">
+
+<script>if (/screenjesus/i.test(navigator.userAgent)) {document.addEventListener("DOMContentLoaded", () => {document.body.style.margin = "0";document.body.innerHTML = `
+<div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#f6f0e6;padding:0;z-index:999999;overflow:hidden;">
+<img src="deskwebp/sjj.webp" style="width:100%;height:100%;object-fit:cover;display:block;"> </div>`;
+  });
+}
+</script>
+
+<style>
+body {
+    font-family: "Gloria Hallelujah", cursive;
+    line-height: 1.2;
+    font-weight: 600;
+    padding: 0;
+    margin: 0;
+    overflow: auto;
+    background: white url("images/skyy.png") repeat;
+    background-size: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    cursor: url("images/cursor.png") 0 0, auto;
+}
+
+body.pointer,
+body.pointer * {
+    cursor: url("images/pointer.png") 0 0, pointer !important;
+}
+
+.bg {
+    position: absolute;
+    margin-top: 10px;
+    width: 1440px;
+    height: 900px;
+    background: url("deskwebp/bg.webp") no-repeat;
+    background-size: cover;
+}
+
+.screen {
+    position: absolute;
+    top: 70px;
+    left: 70px;
+    width: 1300px;
+    height: 647px;
+    overflow: hidden;
+}
+
+.box {
+    position: absolute;
+    display: inline-block;
+}
+
+.roll {
+    width: 100%;
+    overflow: hidden;
+    padding: 10px 0;
+}
+
+.senpai {
+    display: flex;
+    width: max-content;
+    animation: marquee 30s linear infinite;
+}
+
+.rawr {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.friendimg {
+    -webkit-filter:
+        drop-shadow(1px 0 0 white)
+        drop-shadow(-1px 0 0 white)
+        drop-shadow(0 1px 0 white)
+        drop-shadow(0 -1px 0 white);
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.friendimg::after {
+    content: attr(data-hover);
+    position: absolute;
+    bottom: 80%;
+    left: 40%;
+    background: #1c1c1c;
+    color: #c8c6c7;
+    border: 1px solid #c8c6c7;
+    letter-spacing: 2px;
+    padding: 5px;
+    font-size: 10px;
+    opacity: 0;
+    font-family: Architects Daughter, cursive;
+    pointer-events: none;
+}
+
+.friendimg:hover::after {
+    opacity: 1;
+}
+
+.icon {
+    position: absolute;
+    display: inline-block;
+    transition: filter 0.01s ease;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.icon:hover {
+    -webkit-filter:
+        drop-shadow(3px 0 0 white)
+        drop-shadow(-3px 0 0 white)
+        drop-shadow(0 3px 0 white)
+        drop-shadow(0 -3px 0 white);
+}
+
+.close-hotspot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 20px;
+    height: 20px;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.easter {
+    color: #000;
+    text-decoration: none;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: none;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #000;
+}
+
+.num {
+    color: #2e6aaa;
+    text-decoration: none;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+
+@media screen and (max-width: 1200px) {
+    body {
+        zoom: 0.5;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+}
+
+
+.category-nav {
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.category-nav a {
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px;
+    transition: transform 0.2s ease, color 0.2s ease;
+
+}
+.category-nav a:hover {
+       cursor: url("images/pointer.png") 0 0, pointer;
+        font-weight: 900;
+        color: #000;
+
+}
+    .medbox img {
+        width: 200px;
+        height: 300px;
+        object-fit: cover;
+        flex-shrink: 0;
+        cursor: url("images/pointer.png") 0 0, pointer;
+
+      }
+
+
+      .medbox {position:absolute;top:52px;left:22px;width:975px;height:530px;border:none;display:flex;justify-content:center;align-items:flex-start;flex-wrap:wrap;gap:10px;overflow:auto;}
+
+</style>
+
+</head>
+<body>
+
+<div class="bg">
+<div class="screen">
+
+
+<div id="fwendPopup" class="box popup" style="display:none; left: 250px; top:350px; z-index: 99999999999999;"><img src="deskwebp/friends.webp" style="width: 310px;">
+<div class="roll" style="margin:0;width:295px; position: absolute; top: 18px; left: 8px;">
+<div class="senpai" style=" animation: marquee 8s linear infinite;" onmouseenter="this.style.animationPlayState='paused';"
+onmouseleave="this.style.animationPlayState='running';">
+<div class="rawr color">
+<a class="friendimg" href="https://neocities.org/site/todayimsadlikethesky"  data-hover="Ara">
+<img src="doodle/ara.png" style="width:85px; margin-left: -1px; ">
+</a>
+<a class="friendimg" href="https://barndoors.neocities.org" data-hover="Barni">
+<img src="doodle/barni.png" style="width:85px;">
+</a>
+<a class="friendimg" href="https://anthill.neocities.org" data-hover="Ant">
+<img src="doodle/ant.png" style="width:85px; margin: 0 -4px;">
+</a>
+<a class="friendimg" href="https://daliwali.neocities.org" data-hover="Wali">
+<img src="doodle/wali.png" style="width:85px; ">
+</a>
+<a class="friendimg" href="https://psychicnewborn.neocities.org/" data-hover="Tigo">
+<img src="doodle/tigo.gif" style="width:83px; margin: 0 -4px ">
+</a>
+<a class="friendimg" href="https://pirahxcx.neocities.org" data-hover="Pira">
+<img src="doodle/pira.png" style="width:85px;">
+</a>
+<a class="friendimg" href="https://neocities.org/site/todayimsadlikethesky"  data-hover="Ara">
+<img src="doodle/ara.png" style="width:85px; margin-left: -1px; ">
+</a>
+<a class="friendimg" href="https://barndoors.neocities.org" data-hover="Barni">
+<img src="doodle/barni.png" style="width:85px;">
+</a>
+<a class="friendimg" href="https://anthill.neocities.org" data-hover="Ant">
+<img src="doodle/ant.png" style="width:85px; margin: 0 -4px;">
+</a>
+<a class="friendimg" href="https://daliwali.neocities.org" data-hover="Wali">
+<img src="doodle/wali.png" style="width:85px; ">
+</a>
+<a class="friendimg" href="https://psychicnewborn.neocities.org/" data-hover="Tigo">
+<img src="doodle/tigo.gif" style="width:83px; margin: 0 -4px ">
+</a>
+<a class="friendimg" href="https://pirahxcx.neocities.org" data-hover="Pira">
+<img src="doodle/pira.png" style="width:85px;">
+</a>
+
+</div></div></div><div class="close-hotspot" onclick="this.parentElement.style.display='none';"></div>
+</div>
+
+  <div style="left: 0px; top: 617px; position: absolute;"><img src="deskwebp/start.webp" style=" width: 1299px; height: 30px;"></div>
+  <a class="icon" href="cd.html"  style="left: 28px; top: 190px;"><img src="deskwebp/cd.webp" style=" width: 60px;"></a>
+  <a class="icon" href="blogs.html"  style="left: 28px; top: 100px;"><img src="deskwebp/blogs.webp" style=" width: 60px;"></a>
+  <a class="icon" href="library.html"  style="left: 28px; top: 20px;"><img src="deskwebp/books.webp" style=" width: 65px;"></a>
+  <a class="icon" href="mood.html"  style="left: 28px; top: 275px;"><img src="deskwebp/hmp.webp" style=" width: 60px;"></a>
+  <a class="icon" href="img.html"  style="left: 28px; top: 450px;"><img src="deskwebp/img.webp" style=" width: 60px;"></a>
+  <a class="icon" href="art.html"  style="left: 29px; top: 360px;"><img src="deskwebp/artworks.webp" style=" width: 60px;"></a>
+  <a class="icon" href="food.html"  style="left: 130px; top: 190px;"><img src="deskwebp/foods.webp" style=" width: 60px;"></a>
+  <a class="icon" href="ward.html"  style="left: 130px; top: 452px;"><img src="deskwebp/wardrobe.webp" style=" width: 60px;"></a>
+  <a class="icon" href="purse.html"  style="left: 130px; top: 275px;"><img src="deskwebp/purse.webp" style=" width: 60px;"></a>
+  <a class="icon" href="https://neocities.org/site/todayimsadlikethesky"  style="left: 28px; top: 530px;"><img src="deskwebp/nc.webp" style=" width: 60px;"></a>
+  <a class="icon" href="media.html"  style="left:130px; top: 100px;"><img src="deskwebp/media.webp" style=" width: 60px;"></a>
+
+    <a class="icon" onclick="document.getElementById('fwendPopup').style.display='block';" style="position:absolute; left:130px; top:20px;"><img src="deskwebp/fwends.webp" style="width:60px;"></a>
+  <a class="icon" href="chatwide.html"  style="left: 130px; top: 360px;"><img src="deskwebp/chatcon.webp" style=" width: 60px;"></a>
+
+<div class="box" style="left: 220px; top:5px;"><img src="deskwebp/medwin.webp" style="width: 1020px;"><a href="index.html"
+   style="position:absolute; width:70px; height:40px; top: 10px; right: 20px;display:block; cursor:url('images/pointer.png') 0 0, pointer;">
+</a>
+  <div class="medbox">
+
+
+
+
+
+
+<nav class="nav category-nav" style="text-align: center; display: block; width: 100%;">
+<a class="active" onclick="filterByCategory('all', this)">All</a> <span style="opacity: 0.3; color: #12131b;"> &nbsp;|&nbsp; </span>
+<a onclick="filterByCategory('kdrama', this)">K-drama</a> <span style="opacity: 0.3; color: #12131b;"> &nbsp;|&nbsp; </span>
+<a onclick="filterByCategory('manhwa', this)">Manhwa</a> <span style="opacity: 0.3; color: #12131b;"> &nbsp;|&nbsp; </span>
+<a onclick="filterByCategory('anime', this)">Anime</a> <span style="opacity: 0.3; color: #12131b;"> &nbsp;|&nbsp; </span>
+<a onclick="filterByCategory('misc', this)">Misc.</a>
+
+</nav>
+
+
+<div class="movie" data-category="kdrama"><a href="https://asianwiki.com/The_Ordinary_Jackpot" target="_blank"><img src="kdrama/70.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="kdrama"><a href="https://asianwiki.com/Take_Charge_of_My_Heart" target="_blank"><img src="kdrama/69.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt9204072/" target="_blank"><img src="misc/20.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt0338013/?ref_=ext_shr_lnk" target="_blank"><img src="misc/6.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="manhwa" ><a href="https://duke-pendragon.fandom.com/wiki/Duke_Pendragon_Wiki" target="_blank"><img src="asset/manhwa/22.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/A_Shop_for_Killers_S2" target="_blank"><img src="kdrama/67.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt9058654/?ref_=ext_shr_lnk" target="_blank"><img src="misc/5.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Agent_Kim_Reactivated" target="_blank"><img src="kdrama/68.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt0100405/?ref_=ext_shr_lnk" target="_blank"><img src="misc/4.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="manhwa" ><a href="https://nano-mashine.fandom.com/wiki/Nano_Machine" target="_blank"><img src="asset/manhwa/1.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Secret_Romantic_Guesthouse" target="_blank"><img src="kdrama/44.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt38590407/?ref_=ext_shr_lnk" target="_blank"><img src="misc/7.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt13409432/" target="_blank"><img src="asset/anime/1.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Guardian:_The_Lonely_and_Great_God" target="_blank"><img src="kdrama/60.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Trauma_Code:_Heroes_on_Call" target="_blank"><img src="kdrama/26.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt0114924/?ref_=ext_shr_lnk" target="_blank"><img src="misc/2.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="manhwa" ><a href="https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader%E2%80%99s_Viewpoint_Wiki" target="_blank"><img src="asset/manhwa/15.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt6710474/?ref_=ext_shr_lnk" target="_blank"><img src="misc/8.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Extraordinary_Attorney_Woo" target="_blank"><img src="kdrama/64.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt13706018/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/27.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt9054904/?ref_=ext_shr_lnk" target="_blank"><img src="misc/1.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="manhwa" ><a href="https://sss-class-revival-hunter.fandom.com/wiki/SSS-Class_Revival_Hunter_Wiki" target="_blank"><img src="asset/manhwa/24.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/interest/in0000266/?ref_=ext_shr_lnk" target="_blank"><img src="misc/9.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_King:_Eternal_Monarch" target="_blank"><img src="kdrama/65.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Crash_Landing_on_You" target="_blank"><img src="kdrama/66.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt1001508/?ref_=ext_shr_lnk" target="_blank"><img src="misc/3.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt3741634/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/26.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Alchemy_of_Souls" target="_blank"><img src="kdrama/46.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/interest/in0000266/?ref_=ext_shr_lnk" target="_blank"><img src="misc/10.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Alchemy_of_Souls:_Light_and_Shadow" target="_blank"><img src="kdrama/47.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt7964088/" target="_blank"><img src="asset/anime/3.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="manhwa" ><a href="https://return-of-the-blossoming-blade.fandom.com/wiki/Mount_Hua_Sect" target="_blank"><img src="asset/manhwa/2.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt11034066/" target="_blank"><img src="asset/anime/2.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Bon_App%C3%A9tit,_Your_Majesty" target="_blank"><img src="kdrama/48.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://leveling-with-the-gods.fandom.com/wiki/Leveling_With_The_Gods_Wiki" target="_blank"><img src="asset/manhwa/3.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="misc" ><a href="https://www.imdb.com/interest/in0000291/?ref_=ext_shr_lnk" target="_blank"><img src="misc/11.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Vincenzo_(Korean_Drama)" target="_blank"><img src="kdrama/7.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Love_Next_Door" target="_blank"><img src="kdrama/43.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt3398540/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/4.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/A_Killer_Paradox" target="_blank"><img src="kdrama/8.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt8946378/?ref_=ext_shr_lnk" target="_blank"><img src="misc/12.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt12117218/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/5.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/A_Shop_for_Killers" target="_blank"><img src="kdrama/9.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Eve_(Korean_Drama)" target="_blank"><img src="kdrama/1.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt7441658/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/6.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://lout-of-counts-family.fandom.com/wiki/Lout_of_Count%27s_Family_Wiki" target="_blank"><img src="asset/manhwa/5.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/interest/in0000286/?ref_=ext_shr_lnk" target="_blank"><img src="misc/13.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Flower_of_Evil" target="_blank"><img src="kdrama/2.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Kill_Boksoon" target="_blank"><img src="kdrama/3.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt0113824/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/29.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="manhwa" ><a href="https://the-max-level-hero-strikes-back.fandom.com/wiki/The_Max_Level_Hero_Strikes_Back_Wiki" target="_blank"><img src="asset/manhwa/23.png" loading="lazy" alt=""></a></div>
+
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt2278388/?ref_=ext_shr_lnk" target="_blank"><img src="misc/14.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Legend_of_the_Blue_Sea" target="_blank"><img src="kdrama/4.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/18_Again_(Korean_Drama)" target="_blank"><img src="kdrama/5.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt12343534/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/32.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://mercenary-enrollment.fandom.com/wiki/Mercenary_Enrollment_Wiki" target="_blank"><img src="asset/manhwa/6.png" loading="lazy" alt=""></a></div>
+    <div class="movie" data-category="manhwa" ><a href="https://kill-the-hero.fandom.com/wiki/Kill_the_Hero" target="_blank"><img src="asset/manhwa/7.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Strong_Girl_Bong-Soon" target="_blank"><img src="kdrama/6.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt7808344/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/7.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Devil_Judge" target="_blank"><img src="kdrama/10.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt0247638/?ref_=ext_shr_lnk" target="_blank"><img src="misc/15.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt5679720/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/8.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Weak_Hero_Class_2" target="_blank"><img src="kdrama/11.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Family_Matters_(Korean_Drama)" target="_blank"><img src="kdrama/12.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://manager-kim-manhwa.fandom.com/wiki/Manager_Kim_Wiki" target="_blank"><img src="asset/manhwa/8.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Hospital_Playlist" target="_blank"><img src="kdrama/13.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Moving_(Korean_Drama)" target="_blank"><img src="kdrama/14.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt13412606/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/22.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt3228774/?ref_=ext_shr_lnk" target="_blank"><img src="misc/16.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Brave_Citizen" target="_blank"><img src="kdrama/15.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Witch:_Part_1._The_Subversion" target="_blank"><img src="kdrama/16.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://talentswallowing-magician.fandom.com/wiki/Talent-Swallowing_Magician_Wiki" target="_blank"><img src="asset/manhwa/9.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Again_My_Life" target="_blank"><img src="kdrama/17.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt13129190/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/9.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://max-level-newbie.fandom.com/wiki/Max_Level_Newbie_Wiki" target="_blank"><img src="asset/manhwa/10.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Heavenly_Idol" target="_blank"><img src="kdrama/18.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://solo-leveling.fandom.com/wiki/Solo_Leveling_Wiki" target="_blank"><img src="asset/manhwa/18.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Princess_Hours" target="_blank"><img src="kdrama/19.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Because_This_Is_My_First_Life" target="_blank"><img src="kdrama/20.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt5626028/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/11.png" loading="lazy" alt=""></a></div>
+
+   <div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt33612209/?ref_=ext_shr_lnk" target="_blank"><img src="misc/17.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Hyper_Knife" target="_blank"><img src="kdrama/21.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Good_Bad_Mother" target="_blank"><img src="kdrama/22.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://the-player-who-cant-level-up.fandom.com/wiki/The_Player_Who_Can%27t_Level_Up_Wiki" target="_blank"><img src="asset/manhwa/11.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Bad_and_Crazy" target="_blank"><img src="kdrama/23.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Made_in_Korea_(Korean_Drama)" target="_blank"><img src="kdrama/24.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://return-of-the-crazy-demon.fandom.com/wiki/Return_of_the_Crazy_Demon_Wiki" target="_blank"><img src="asset/manhwa/12.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/High_School_Return_of_a_Gangster" target="_blank"><img src="kdrama/45.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Trigger_(Netflix)" target="_blank"><img src="kdrama/25.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt0245429/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/18.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Uncanny_Counter" target="_blank"><img src="kdrama/27.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Vigilante_(Korean_Drama)" target="_blank"><img src="kdrama/28.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Cheer_Up!_(Korean_Drama)" target="_blank"><img src="kdrama/29.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://murimlogin.fandom.com/wiki/Murim_Login_Wiki" target="_blank"><img src="asset/manhwa/14.png" loading="lazy" alt=""></a></div>
+     <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt4489416/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/10.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt0398808/?ref_=ext_shr_lnk" target="_blank"><img src="misc/18.png" loading="lazy" alt=""></a></div>
+
+
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Tempest_(Korean_Drama)" target="_blank"><img src="kdrama/30.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://return-of-the-disaster-class-hero.fandom.com/wiki/The_Return_of_the_Disaster-Class_Hero_Wiki" target="_blank"><img src="asset/manhwa/13.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/It%27s_Okay_to_Not_Be_Okay" target="_blank"><img src="kdrama/31.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Mr._Queen" target="_blank"><img src="kdrama/32.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt9304350/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/12.png" loading="lazy" alt=""></a></div>
+<div class="movie" data-category="misc" ><a href="https://www.imdb.com/title/tt0250494/?ref_=ext_shr_lnk" target="_blank"><img src="misc/19.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Our_Unwritten_Seoul" target="_blank"><img src="kdrama/33.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Buried_Hearts" target="_blank"><img src="kdrama/34.png" loading="lazy" alt=""></a></div>
+ 
+
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt15222080/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/33.png" loading="lazy" alt=""></a></div>
+
+  <div class="movie" data-category="manhwa" ><a href="https://tbate.fandom.com/wiki/The_Beginning_After_The_End_Wiki" target="_blank"><img src="asset/manhwa/4.png" loading="lazy" alt=""></a></div>
+
+
+
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Taxi_Driver_(Korean_Drama)" target="_blank"><img src="kdrama/35.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://tomb-raider-king.fandom.com/wiki/Tomb_Raider_King_Wiki" target="_blank"><img src="asset/manhwa/16.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/King_the_Land" target="_blank"><img src="kdrama/36.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt2340841/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/17.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Mantis_(Netflix)" target="_blank"><img src="kdrama/37.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/I,_The_Executioner" target="_blank"><img src="kdrama/38.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt0108432/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/21.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Yaksha:_Ruthless_Operations" target="_blank"><img src="kdrama/39.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt5311514/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/16.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Judge_from_Hell" target="_blank"><img src="kdrama/40.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://tapas.io/series/fight-like-a-girl/info" target="_blank"><img src="asset/manhwa/17.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/When_The_Phone_Rings" target="_blank"><img src="kdrama/41.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Doctor_Slump" target="_blank"><img src="kdrama/42.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt0347149/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/13.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Glory" target="_blank"><img src="kdrama/49.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Study_Group" target="_blank"><img src="kdrama/50.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt6112556/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/31.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt5249462/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/19.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/One_Dollar_Lawyerg" target="_blank"><img src="kdrama/51.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://the-dark-magician-transmigrates-after-66666-years.fandom.com/wiki/Main_Page" target="_blank"><img src="asset/manhwa/21.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Space_Sweepers" target="_blank"><img src="kdrama/52.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Bogota:_City_of_the_Lost" target="_blank"><img src="kdrama/53.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/My_Love_From_the_Star" target="_blank"><img src="kdrama/54.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt0877057/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/24.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt1214085/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/25.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Arthdal_Chronicles" target="_blank"><img src="kdrama/55.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/She_Was_Pretty" target="_blank"><img src="kdrama/56.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt6354518/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/30.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Who_Are_You:_School_2015" target="_blank"><img src="kdrama/57.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://mysranks.fandom.com/wiki/The_S-Ranks_That_I_Raised" target="_blank"><img src="asset/manhwa/19.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Healer" target="_blank"><img src="kdrama/58.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_K2" target="_blank"><img src="kdrama/59.png" loading="lazy" alt=""></a></div>
+   <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt11958344/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/14.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="anime" ><a href="https://www.imdb.com/title/tt13196080/?ref_=ext_shr_lnk" target="_blank"><img src="asset/anime/15.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/Touch_Your_Heart" target="_blank"><img src="kdrama/61.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/The_Heirs_-_Korean_Drama" target="_blank"><img src="kdrama/62.png" loading="lazy" alt=""></a></div>
+  <div class="movie" data-category="manhwa" ><a href="https://villain-to-kill-webtoons.fandom.com/wiki/Villain_to_Kill_(Webtoons)_Wiki" target="_blank"><img src="asset/manhwa/20.png" loading="lazy" alt=""></a></div>
+ <div class="movie" data-category="kdrama" ><a href="https://asianwiki.com/While_You_Were_Sleeping_(2017)" target="_blank"><img src="kdrama/63.png" loading="lazy" alt=""></a></div>
+
+
+
+
+
+
+
+
+    </div>
+</div>
+
+
+<p id="clock" style="position:absolute; bottom: 2px; right:20px; margin:0;"></p>
+</div>
+</div>
+
+<script>
+function updateClock() {
+  const now = new Date();
+  const time = new Intl.DateTimeFormat("en-PH", {
+    timeZone: "Asia/Manila",
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true
+  }).format(now);document.getElementById("clock").textContent = time;}updateClock(); setInterval(updateClock, 60000); 
+</script>
+<script>
+let highestZ = 1;
+document.querySelectorAll(".box").forEach(item => {
+    let offsetX = 0;
+    let offsetY = 0;
+    let isDragging = false;
+    item.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        item.style.zIndex = ++highestZ;
+        offsetX = e.clientX - item.offsetLeft;
+        offsetY = e.clientY - item.offsetTop;
+        e.preventDefault();
+    });
+    document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        item.style.left = (e.clientX - offsetX) + "px";
+        item.style.top = (e.clientY - offsetY) + "px";
+    });
+
+    document.addEventListener("mouseup", () => {
+        isDragging = false;
+    });
+    const img = item.querySelector("img");
+    if (img) {
+        img.addEventListener("dragstart", (e) => {
+            e.preventDefault();
+        });
+    }
+});
+</script>
+
+<script>
+    document.getElementById("openChat").onclick = function () {
+    document.getElementById("chatPopup").style.display = "block";};
+</script>
+
+
+<script>
+    function filterMovies() {
+        const movies = document.querySelectorAll('.movie');
+        const categoryLinks = document.querySelectorAll('.nav.category-nav a');
+
+        const selectedCategory =
+            Array.from(categoryLinks)
+                .find(link => link.classList.contains('active'))
+                ?.getAttribute('onclick')
+                .match(/'([^']+)'/)[1] || 'all';
+
+        movies.forEach(movie => {
+            const matchesCategory =
+                (selectedCategory === 'all' || movie.dataset.category === selectedCategory);
+
+            movie.style.display = matchesCategory ? 'block' : 'none';
+        });
+    }
+
+    function filterByCategory(category, element) {
+        const categoryLinks = document.querySelectorAll('.nav.category-nav a');
+
+        categoryLinks.forEach(link => link.classList.remove('active'));
+        element.classList.add('active');
+
+        filterMovies();
+    }
+
+    function showReview(movie) {
+        movie.querySelector('.review').style.display = 'block';
+    }
+
+    function hideReview(movie) {
+        movie.querySelector('.review').style.display = 'none';
+    }
+</script>
+</body>
+</html>

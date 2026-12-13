@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" rel="stylesheet">
+<title>todayimsadlikethesky</title><link rel="icon" href="deskwebp/ha.webp">
+<script>if (/screenjesus/i.test(navigator.userAgent)) {document.addEventListener("DOMContentLoaded", () => {document.body.style.margin = "0";document.body.innerHTML = `
+<div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#f6f0e6;padding:0;z-index:999999;overflow:hidden;">
+<img src="deskwebp/notesj.webp" style="width:100%;height:100%;object-fit:cover;display:block;"> </div>`;
+  });
+}
+</script>
+
+
+<style>
+
+
+body {
+    font-family: "Gloria Hallelujah", cursive;
+    line-height: 1.2;
+    font-weight: 600;
+    padding: 0;
+    margin: 0;
+    background: white;
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start;
+    background-size: cover;
+    background-image: url('images/skyy.png');
+    background-repeat: repeat;
+    background-size: 500px;
+
+}
+
+body {
+  cursor: url("images/cursor.png") 0 0, auto;
+}
+
+body.pointer,
+body.pointer * {
+  cursor: url("images/pointer.png") 0 0, pointer !important;
+}
+.bg{
+    position:absolute;
+    margin-top: 10px;
+    width:1440px;
+    height:900px;
+    background-image: url('deskwebp/bg.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.screen{
+    position: absolute;
+    top: 70px;
+    left: 70px;
+    width: 1300px;
+    height: 647px;
+    overflow: hidden;
+}
+
+
+.box {
+    position: absolute;                                   
+    display: inline-block;                                                        
+}
+
+
+
+.roll {
+    width: 100%;
+    overflow: hidden;
+    padding: 10px 0;
+}
+
+.senpai {
+    display: flex;
+    width: max-content;
+    animation: marquee 30s linear infinite;
+}
+
+.rawr {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+        @keyframes marquee {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+.friendimg{
+-webkit-filter:
+drop-shadow(1px 0 0 white)
+drop-shadow(-1px 0 0 white)
+drop-shadow(0 1px 0 white)
+drop-shadow(0 -1px 0 white);
+cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.friendimg::after {
+  content: attr(data-hover);
+  position: absolute;
+  bottom: 80%;
+  left: 40%;
+ background: #1c1c1c;
+  color: #c8c6c7;
+   border: 1px solid #c8c6c7;
+ letter-spacing: 2px;
+  padding: 5px;
+  font-size: 10px;
+opacity: 0;
+  font-family: Architects Daughter, cursive;
+  pointer-events: none;
+}
+
+.friendimg:hover::after {
+  opacity: 1;
+}
+
+
+
+.icon {
+    position: absolute;
+    display: inline-block;
+    transition: filter 0.01s ease;
+cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.icon:hover {
+    -webkit-filter:
+        drop-shadow(3px 0 0 white)
+        drop-shadow(-3px 0 0 white)
+        drop-shadow(0 3px 0 white)
+        drop-shadow(0 -3px 0 white);
+
+}
+
+
+
+.folder:hover {
+    transform: scale(1.2);
+    -webkit-filter:
+        drop-shadow(3px 0 0 black)
+        drop-shadow(-3px 0 0 black)
+        drop-shadow(0 3px 0 black)
+        drop-shadow(0 -3px 0 black);
+
+}
+
+.close-hotspot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 20px;   
+    height: 20px; 
+   cursor: url("images/pointer.png") 0 0, pointer;}
+        .easter {
+            color: #000;
+            text-decoration: none;
+             cursor: url("images/pointer.png") 0 0, pointer;
+        }
+</style>
+</head>
+<body>
+
+<div class="bg">
+<div class="screen">
+<div id="fwendPopup" class="box popup" style="display:none; left: 10px; top:515px; z-index: 999;"><img src="deskwebp/friends.webp" style="width: 310px;">
+<div class="roll" style="margin:0;width:295px; position: absolute; top: 15px; left: 8px;">
+<div class="senpai" style=" animation: marquee 8s linear infinite;" onmouseenter="this.style.animationPlayState='paused';"
+onmouseleave="this.style.animationPlayState='running';">
+<div class="rawr color">
+<a class="friendimg" href="https://neocities.org/site/todayimsadlikethesky"  data-hover="Ara">
+<img src="doodle/ara.png" style="width:70px; margin-left: -1px; ">
+</a>
+<a class="friendimg" href="https://barndoors.neocities.org" data-hover="Barni">
+<img src="doodle/barni.png" style="width:70px;">
+</a>
+<a class="friendimg" href="https://anthill.neocities.org" data-hover="Ant">
+<img src="doodle/ant.png" style="width:70px; margin: 0 -4px;">
+</a>
+<a class="friendimg" href="https://daliwali.neocities.org" data-hover="Wali">
+<img src="doodle/wali.png" style="width:70px; ">
+</a>
+<a class="friendimg" href="https://psychicnewborn.neocities.org/" data-hover="Tigo">
+<img src="doodle/tigo.gif" style="width:68px; margin: 0 -4px ">
+</a>
+<a class="friendimg" href="https://pirahxcx.neocities.org" data-hover="Pira">
+<img src="doodle/pira.png" style="width:70px;">
+</a>
+<a class="friendimg" href="https://neocities.org/site/todayimsadlikethesky"  data-hover="Ara">
+<img src="doodle/ara.png" style="width:70px; margin-left: -1px; ">
+</a>
+<a class="friendimg" href="https://barndoors.neocities.org" data-hover="Barni">
+<img src="doodle/barni.png" style="width:70px;">
+</a>
+<a class="friendimg" href="https://anthill.neocities.org" data-hover="Ant">
+<img src="doodle/ant.png" style="width:70px; margin: 0 -4px;">
+</a>
+<a class="friendimg" href="https://daliwali.neocities.org" data-hover="Wali">
+<img src="doodle/wali.png" style="width:70px; ">
+</a>
+<a class="friendimg" href="https://psychicnewborn.neocities.org/" data-hover="Tigo">
+<img src="doodle/tigo.gif" style="width:68px; margin: 0 -4px ">
+</a>
+<a class="friendimg" href="https://pirahxcx.neocities.org" data-hover="Pira">
+<img src="doodle/pira.png" style="width:70px;">
+</a>
+</div></div></div>
+<p style="margin: 0; color:#fff; font-size:10px; position: absolute; bottom: 15px; left: 12px;"><a href="deskwebp/ghibli.webp" target="_blank" class="easter">Unfortunate ppl who had to endure my online existence.</a></p><div class="close-hotspot" onclick="this.parentElement.style.display='none';"></div></div>
+
+  <div style="left: 0px; top: 617px; position: absolute;"><img src="deskwebp/start.webp" style=" width: 1299px; height: 30px;"></div>
+  <a class="icon" href="cd.html"  style="left: 28px; top: 190px;"><img src="deskwebp/cd.webp" style=" width: 60px;"></a>
+  <a class="icon" href="blogs.html"  style="left: 28px; top: 100px;"><img src="deskwebp/blogs.webp" style=" width: 60px;"></a>
+  <a class="icon" href="rb.html"  style="left: 28px; top: 20px;"><img src="deskwebp/old.webp" style=" width: 60px;"></a>
+  <a class="icon" href="mood.html"  style="left: 28px; top: 275px;"><img src="deskwebp/hmp.webp" style=" width: 60px;"></a>
+  <a class="icon" href="img.html"  style="left: 28px; top: 450px;"><img src="deskwebp/img.webp" style=" width: 60px;"></a>
+  <a class="icon" href="art.html"  style="left: 29px; top: 360px;"><img src="deskwebp/artworks.webp" style=" width: 60px;"></a>
+  <a class="icon" href="food.html"  style="left: 130px; top: 190px;"><img src="deskwebp/foods.webp" style=" width: 60px;"></a>
+  <a class="icon" href="note.html"  style="left: 130px; top: 100px;"><img src="deskwebp/notes.webp" style=" width: 60px;"></a>
+    <a class="icon" href="https://neocities.org/site/todayimsadlikethesky"  style="left: 28px; top: 530px;"><img src="deskwebp/nc.webp" style=" width: 60px;"></a>
+
+  <a class="icon" href="media.html"  style="left: 130px; top: 530px;"><img src="deskwebp/media.webp" style=" width: 60px;"></a>
+  <a class="icon" href="ward.html"  style="left: 130px; top: 452px;"><img src="deskwebp/wardrobe.webp" style=" width: 60px;"></a>
+  <a class="icon" href="purse.html"  style="left: 130px; top: 275px;"><img src="deskwebp/purse.webp" style=" width: 60px;"></a>
+  <a class="icon" onclick="document.getElementById('fwendPopup').style.display='block';" style="position:absolute; left:130px; top:20px;"><img src="deskwebp/fwends.webp" style="width:60px;"></a>
+  <a class="icon" href="chatwide.html"  style="left: 130px; top: 360px;"><img src="deskwebp/chatcon.webp" style=" width: 60px;"></a>
+
+<div class="box" style="left: 220px; top:5px;"><img src="deskwebp/studywin.webp" style="width: 1020px;"><a href="index.html"
+   style="position:absolute; width:70px; height:40px; top: 10px; right: 20px;display:block; cursor:url('images/pointer.png') 0 0, pointer;">
+</a>
+<div style="position:absolute; top:82px;  left:42px;  width:955px;  height:500px;  display:flex;  gap: 20px;  border:none;">
+
+    <a class="folder"  href="https://drive.proton.me/urls/JMAC8SMX2R#AWPaAOOeb3gy" target="_blank"
+       style="display:block; width:max-content; height:100px; margin:0; padding:0;">
+        <img src="deskwebp/far.webp"
+             alt="far"
+             style="display:block; width:auto; height:100px; cursor:url('images/pointer.png') 0 0, pointer;">
+    </a>
+
+    <a class="folder"  href="https://drive.proton.me/urls/MR95HSKYER#dVe3YRaLvFWI" target="_blank"
+       style="display:block; width:max-content; height:100px; margin:0; padding:0;">
+        <img src="deskwebp/aud.webp"
+             alt="aud"
+             style="display:block; width:auto; height:100px; cursor:url('images/pointer.png') 0 0, pointer;">
+    </a>
+
+    <a class="folder"  href="https://drive.proton.me/urls/SBB2YKFPN8#fBLOhd3BQTSo" target="_blank"
+       style="display:block; width:max-content; height:100px; margin:0; padding:0;">
+        <img src="deskwebp/tax.webp"
+             alt="tax"
+             style="display:block; width:auto; height:100px; cursor:url('images/pointer.png') 0 0, pointer;">
+    </a>
+
+    <a class="folder"  href="https://drive.proton.me/urls/RDVM4C8RY0#ZeaPvTDkFFpN" target="_blank"
+       style="display:block; width:max-content; height:100px; margin:0; padding:0;">
+        <img src="deskwebp/rfbt.webp"
+             alt="rfbt"
+             style="display:block; width:auto; height:100px; cursor:url('images/pointer.png') 0 0, pointer;">
+    </a>
+
+    <a class="folder"  href="https://drive.proton.me/urls/EEQX04K59R#YzPydoxKc6hV" target="_blank"
+       style="display:block; width:max-content; height:100px; margin:0; padding:0;">
+        <img src="deskwebp/ms.webp"
+             alt="ms"
+             style="display:block; width:auto; height:100px; cursor:url('images/pointer.png') 0 0, pointer;">
+    </a>
+
+    <a class="folder"  href="https://drive.proton.me/urls/XG1S0GD4NC#hX4cKBab4BZV" target="_blank"
+       style="display:block; width:max-content; height:100px; margin:0; padding:0;">
+        <img src="deskwebp/afar.webp"
+             alt="afar"
+             style="display:block; width:auto; height:100px; cursor:url('images/pointer.png') 0 0, pointer;">
+    </a>
+
+</div>
+</div>
+
+<p id="clock" style="position:absolute; bottom: 2px; right:20px; margin:0;"></p>
+</div>
+</div>
+
+<script>
+function updateClock() {
+  const now = new Date();
+  const time = new Intl.DateTimeFormat("en-PH", {
+    timeZone: "Asia/Manila",
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true
+  }).format(now);document.getElementById("clock").textContent = time;}updateClock(); setInterval(updateClock, 60000); 
+</script>
+<script>
+let highestZ = 1;
+document.querySelectorAll(".box").forEach(item => {
+    let offsetX = 0;
+    let offsetY = 0;
+    let isDragging = false;
+    item.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        item.style.zIndex = ++highestZ;
+        offsetX = e.clientX - item.offsetLeft;
+        offsetY = e.clientY - item.offsetTop;
+        e.preventDefault();
+    });
+    document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        item.style.left = (e.clientX - offsetX) + "px";
+        item.style.top = (e.clientY - offsetY) + "px";
+    });
+
+    document.addEventListener("mouseup", () => {
+        isDragging = false;
+    });
+    const img = item.querySelector("img");
+    if (img) {
+        img.addEventListener("dragstart", (e) => {
+            e.preventDefault();
+        });
+    }
+});
+</script>
+
+<script>
+    document.getElementById("openChat").onclick = function () {
+    document.getElementById("chatPopup").style.display = "block";};
+</script>
+</body>
+</html>

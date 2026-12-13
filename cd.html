@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" rel="stylesheet">
+<title>todayimsadlikethesky</title><link rel="icon" href="deskwebp/ha.webp">
+
+<script>if (/screenjesus/i.test(navigator.userAgent)) {document.addEventListener("DOMContentLoaded", () => {document.body.style.margin = "0";document.body.innerHTML = `
+<div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#f6f0e6;padding:0;z-index:999999;overflow:hidden;">
+<img src="deskwebp/sjj.webp" style="width:100%;height:100%;object-fit:cover;display:block;"> </div>`;
+  });
+}
+</script>
+
+<style>
+body {
+    font-family: "Gloria Hallelujah", cursive;
+    line-height: 1.2;
+    font-weight: 600;
+    padding: 0;
+    margin: 0;
+    overflow: auto;
+    background: white url("images/skyy.png") repeat;
+    background-size: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    cursor: url("images/cursor.png") 0 0, auto;
+}
+
+body.pointer,
+body.pointer * {
+    cursor: url("images/pointer.png") 0 0, pointer !important;
+}
+
+.bg {
+    position: absolute;
+    margin-top: 10px;
+    width: 1440px;
+    height: 900px;
+    background: url("deskwebp/bg.webp") no-repeat;
+    background-size: cover;
+}
+
+.screen {
+    position: absolute;
+    top: 70px;
+    left: 70px;
+    width: 1300px;
+    height: 647px;
+    overflow: hidden;
+}
+
+.box {
+    position: absolute;
+    display: inline-block;
+}
+
+.roll {
+    width: 100%;
+    overflow: hidden;
+    padding: 10px 0;
+}
+
+.senpai {
+    display: flex;
+    width: max-content;
+    animation: marquee 30s linear infinite;
+}
+
+.rawr {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.friendimg {
+    -webkit-filter:
+        drop-shadow(1px 0 0 white)
+        drop-shadow(-1px 0 0 white)
+        drop-shadow(0 1px 0 white)
+        drop-shadow(0 -1px 0 white);
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.friendimg::after {
+    content: attr(data-hover);
+    position: absolute;
+    bottom: 80%;
+    left: 40%;
+    background: #1c1c1c;
+    color: #c8c6c7;
+    border: 1px solid #c8c6c7;
+    letter-spacing: 2px;
+    padding: 5px;
+    font-size: 10px;
+    opacity: 0;
+    font-family: Architects Daughter, cursive;
+    pointer-events: none;
+}
+
+.friendimg:hover::after {
+    opacity: 1;
+}
+
+.icon {
+    position: absolute;
+    display: inline-block;
+    transition: filter 0.01s ease;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.icon:hover {
+    -webkit-filter:
+        drop-shadow(3px 0 0 white)
+        drop-shadow(-3px 0 0 white)
+        drop-shadow(0 3px 0 white)
+        drop-shadow(0 -3px 0 white);
+}
+
+.close-hotspot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 20px;
+    height: 20px;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.easter {
+    color: #000;
+    text-decoration: none;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: none;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #000;
+}
+
+.num {
+    color: #2e6aaa;
+    text-decoration: none;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+
+@media screen and (max-width: 1200px) {
+    body {
+        zoom: 0.5;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+}
+
+
+.song-week-container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; padding: 15px; box-sizing: border-box; } .song-card { display: flex; flex-direction: row; align-items: center; gap: 12px; margin: 0; padding: 10px; box-sizing: border-box; min-width: 0; }
+
+.song-video {
+    width: 250px;
+    flex-shrink: 0;
+    aspect-ratio: 16 / 9;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.song-video iframe {
+    width: 250px;
+    height: 100%;
+    border: none;
+    display: block;
+    border-radius: 10px;
+}
+
+.video-thumbnail {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    cursor: url("images/pointer.png") 0 0, pointer;
+}
+
+.video-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    padding: 0;
+    transition: opacity 0.2s ease;
+    z-index: 88;
+}
+
+.video-thumbnail:hover img {
+    opacity: 1;
+}
+
+.song-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.song-week {
+    font-size: 9px;
+    opacity: 0.9;
+    margin-bottom: 5px;
+    color: #73A9EC;
+
+}
+
+.song-title {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.song-date {
+    font-size: 9px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+   opacity: 0.6;
+}
+
+.song-review {
+    font-size: 10px;
+    line-height: 1.6;
+     opacity: 0.6;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="bg">
+<div class="screen">
+
+
+<div id="fwendPopup" class="box popup" style="display:none; left: 250px; top:350px; z-index: 99999999999999;"><img src="deskwebp/friends.webp" style="width: 310px;">
+<div class="roll" style="margin:0;width:295px; position: absolute; top: 18px; left: 8px;">
+<div class="senpai" style=" animation: marquee 8s linear infinite;" onmouseenter="this.style.animationPlayState='paused';"
+onmouseleave="this.style.animationPlayState='running';">
+<div class="rawr color">
+<a class="friendimg" href="https://neocities.org/site/todayimsadlikethesky"  data-hover="Ara">
+<img src="doodle/ara.png" style="width:85px; margin-left: -1px; ">
+</a>
+<a class="friendimg" href="https://barndoors.neocities.org" data-hover="Barni">
+<img src="doodle/barni.png" style="width:85px;">
+</a>
+<a class="friendimg" href="https://anthill.neocities.org" data-hover="Ant">
+<img src="doodle/ant.png" style="width:85px; margin: 0 -4px;">
+</a>
+<a class="friendimg" href="https://daliwali.neocities.org" data-hover="Wali">
+<img src="doodle/wali.png" style="width:85px; ">
+</a>
+<a class="friendimg" href="https://psychicnewborn.neocities.org/" data-hover="Tigo">
+<img src="doodle/tigo.gif" style="width:83px; margin: 0 -4px ">
+</a>
+<a class="friendimg" href="https://pirahxcx.neocities.org" data-hover="Pira">
+<img src="doodle/pira.png" style="width:85px;">
+</a>
+<a class="friendimg" href="https://neocities.org/site/todayimsadlikethesky"  data-hover="Ara">
+<img src="doodle/ara.png" style="width:85px; margin-left: -1px; ">
+</a>
+<a class="friendimg" href="https://barndoors.neocities.org" data-hover="Barni">
+<img src="doodle/barni.png" style="width:85px;">
+</a>
+<a class="friendimg" href="https://anthill.neocities.org" data-hover="Ant">
+<img src="doodle/ant.png" style="width:85px; margin: 0 -4px;">
+</a>
+<a class="friendimg" href="https://daliwali.neocities.org" data-hover="Wali">
+<img src="doodle/wali.png" style="width:85px; ">
+</a>
+<a class="friendimg" href="https://psychicnewborn.neocities.org/" data-hover="Tigo">
+<img src="doodle/tigo.gif" style="width:83px; margin: 0 -4px ">
+</a>
+<a class="friendimg" href="https://pirahxcx.neocities.org" data-hover="Pira">
+<img src="doodle/pira.png" style="width:85px;">
+</a>
+
+</div></div></div><div class="close-hotspot" onclick="this.parentElement.style.display='none';"></div>
+</div>
+
+  <div style="left: 0px; top: 617px; position: absolute;"><img src="deskwebp/start.webp" style=" width: 1299px; height: 30px;"></div>
+  <a class="icon" href="cd.html"  style="left: 28px; top: 190px;"><img src="deskwebp/cd.webp" style=" width: 60px;"></a>
+  <a class="icon" href="blogs.html"  style="left: 28px; top: 100px;"><img src="deskwebp/blogs.webp" style=" width: 60px;"></a>
+  <a class="icon" href="library.html"  style="left: 28px; top: 20px;"><img src="deskwebp/books.webp" style=" width: 65px;"></a>
+  <a class="icon" href="mood.html"  style="left: 28px; top: 275px;"><img src="deskwebp/hmp.webp" style=" width: 60px;"></a>
+  <a class="icon" href="img.html"  style="left: 28px; top: 450px;"><img src="deskwebp/img.webp" style=" width: 60px;"></a>
+  <a class="icon" href="art.html"  style="left: 29px; top: 360px;"><img src="deskwebp/artworks.webp" style=" width: 60px;"></a>
+  <a class="icon" href="food.html"  style="left: 130px; top: 190px;"><img src="deskwebp/foods.webp" style=" width: 60px;"></a>
+  <a class="icon" href="ward.html"  style="left: 130px; top: 452px;"><img src="deskwebp/wardrobe.webp" style=" width: 60px;"></a>
+  <a class="icon" href="purse.html"  style="left: 130px; top: 275px;"><img src="deskwebp/purse.webp" style=" width: 60px;"></a>
+  <a class="icon" href="https://neocities.org/site/todayimsadlikethesky"  style="left: 28px; top: 530px;"><img src="deskwebp/nc.webp" style=" width: 60px;"></a>
+  <a class="icon" href="media.html"  style="left:130px; top: 100px;"><img src="deskwebp/media.webp" style=" width: 60px;"></a>
+  <a class="icon" onclick="document.getElementById('fwendPopup').style.display='block';" style="position:absolute; left:130px; top:20px;"><img src="deskwebp/fwends.webp" style="width:60px;"></a>
+  <a class="icon" href="chatwide.html"  style="left: 130px; top: 360px;"><img src="deskwebp/chatcon.webp" style=" width: 60px;"></a>
+
+<div class="box" style="left: 220px; top:5px;"><img src="deskwebp/cdwin.webp" style="width: 1020px;"><a href="index.html"
+   style="position:absolute; width:70px; height:40px; top: 10px; right: 20px;display:block; cursor:url('images/pointer.png') 0 0, pointer;">
+</a>
+  <div style="position:absolute; top:52px; left:22px; width:975px; height:530px; border:none; overflow: auto;">
+
+
+
+
+<div class="song-week-container">
+
+
+
+
+
+
+
+
+
+    <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb16.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb16.png" alt="">
+    </div>
+
+    <iframe
+        src="https://www.youtube.com/embed/Sr3X0DCXI-M?si=qDQt4Q4OcQOad3W7 "
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 16
+            </div>
+
+            <div class="song-title">
+The Greatest Showman - A Million Dreams
+            </div>
+
+            <div class="song-date">
+               October 18, 2026
+            </div>
+
+            <div class="song-review">
+ Everyday is a battle against my darkest thoughts. But I have a million dreams.
+            </div>
+        </div> </div>
+
+
+
+
+
+
+
+    <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb15.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb15.png" alt="">
+    </div>
+
+    <iframe
+        src="https://www.youtube.com/embed/zP6eqCOM7tk?si=iM3s4EVeFmpADfBb"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+
+
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 15
+            </div>
+
+            <div class="song-title">
+GloRilla - TGIF 
+            </div>
+
+            <div class="song-date">
+               October 11, 2026
+            </div>
+
+            <div class="song-review">
+seeing Glo happy and having fun inspires me to be happy too. 
+            </div>
+        </div> </div>
+
+
+
+
+
+
+
+
+
+
+
+    <div class="song-card">
+<div class="song-video" data-thumb="images/thumb/thumb14.png">
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb14.png" alt="">
+    </div>
+    <iframe
+        src="https://www.youtube.com/embed/oVq-4CaLDvM?si=s-ee4Kd82GPPYBls"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe></div>
+   <div class="song-info">
+            <div class="song-week">
+                WEEK 14
+            </div>
+            <div class="song-title">
+Sampaguita - Nosi Ba Lasi 
+            </div>
+            <div class="song-date">
+               October 4, 2026
+            </div>
+            <div class="song-review">
+             A song I’d never get tired of singing in screamo voice at a karaoke bar.
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb13.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb13.png" alt="">
+    </div>
+
+    <iframe
+        src="https://www.youtube.com/embed/fFt0s7crDfo?controls=0"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 13
+            </div>
+
+            <div class="song-title">
+                Mother Mother - Hayloft I 
+            </div>
+
+            <div class="song-date">
+               September 27, 2026
+            </div>
+
+            <div class="song-review">
+              crazy how this song brings back so many unhinged memories.
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+    <div class="song-card">
+
+ <div class="song-video" data-thumb="images/thumb/thumb12.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb12.png" alt="">
+    </div>
+
+    <iframe
+        src="https://www.youtube.com/embed/EVQXnuzRCiw?controls=0"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 12
+            </div>
+
+            <div class="song-title">
+                Mxmtoon - mona lisa
+            </div>
+
+            <div class="song-date">
+               September 20, 2026
+            </div>
+
+            <div class="song-review">
+               Be ur own muse :>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <div class="song-card">
+<div class="song-video" data-thumb="images/thumb/thumb11.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb11.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube-nocookie.com/embed/n3M4GrEEQTI?si=k8NghmVaP6n4YMTP&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 11
+            </div>
+
+            <div class="song-title">
+               Marina - Bubblegum Bitch
+            </div>
+
+            <div class="song-date">
+               September 13, 2026
+            </div>
+
+            <div class="song-review">
+               banger. i lyk how this song makes me feel :3
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb10.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb10.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/ig7EKb6BrQk?si=_BSIgMIgPtXE6iz1&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 10
+            </div>
+
+            <div class="song-title">
+                Crazy Music - Chicken Banana
+            </div>
+
+            <div class="song-date">
+               September 6, 2026
+            </div>
+
+            <div class="song-review">
+                CHICKEN BANANA<br>
+CHICKEN BANANA<br>
+CHICKEN BANANA<br>
+BANANA<br>
+BANANA <br>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb9.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb9.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/wH3JmLBOnMU?si=NLleUgfSli9K7dg8&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 09
+            </div>
+
+            <div class="song-title">
+                Stellar - Ashes 
+            </div>
+
+            <div class="song-date">
+               August 30, 2026
+            </div>
+
+            <div class="song-review">
+               cool beats, cringy lyrics
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="song-card">
+
+
+<div class="song-video" data-thumb="images/thumb/thumb8.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb8.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/hKN3Mt0-hjk?si=Yf1ndhDh1UNqtWrE&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 08
+            </div>
+
+            <div class="song-title">
+                GOT7 - Poison
+            </div>
+
+            <div class="song-date">
+               August 23, 2026
+            </div>
+
+            <div class="song-review">
+                sexy song, sexy moves, sexy men.
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+  <div class="song-card">
+<div class="song-video" data-thumb="images/thumb/thumb7.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb7.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/KmrRGxxCYrc?si=lLI4_be8ntAIyT7D&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 07
+            </div>
+
+            <div class="song-title">
+              Fool - Cavetown
+            </div>
+
+            <div class="song-date">
+               August 16, 2026
+            </div>
+
+            <div class="song-review">
+              ... a song I can't stop singing back in 12th grade. 
+            </div>
+
+        </div>
+
+    </div>
+
+
+ 
+
+    <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb3.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb3.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/3pTIUQIFZk4?si=4mhJHK20brMxiGBa&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 06
+            </div>
+
+            <div class="song-title">
+                AJJ - People II: The Reckoning
+            </div>
+
+            <div class="song-date">
+                August 9, 2026
+            </div>
+
+            <div class="song-review">
+                sounds like my raging intrusive thoughts. i love it.
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <div class="song-card">
+<div class="song-video" data-thumb="images/thumb/thumb5.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb5.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/m5HXJIzaEoE?si=x2NLbXQbHBCAvn72&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 05
+            </div>
+
+            <div class="song-title">           
+                Karencitta - Cebuana
+            </div>
+
+            <div class="song-date">
+                August 2, 2026
+            </div>
+
+            <div class="song-review">
+               a rare bisdak rap 🔥🔥🔥
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="song-card">
+<div class="song-video" data-thumb="images/thumb/thumb4.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb4.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/QPIK4-zAH3k?si=1_ljur_km61h7Z8f&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 04
+            </div>
+
+            <div class="song-title">
+                Limbo - Airplane Mode
+            </div>
+
+            <div class="song-date">
+                July 26, 2026
+            </div>
+
+            <div class="song-review">
+              song when you just wanna feel miserable and cute :P
+            </div>
+
+        </div>
+
+    </div>
+
+
+   <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb6.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb6.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/Vqhv-OisoMU?si=43xhI2zrS5g5n6U_&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 03
+            </div>
+
+            <div class="song-title">
+                ASMRZ - goodnight ojosama
+            </div>
+
+            <div class="song-date">
+                 July 19, 2026
+            </div>
+
+            <div class="song-review">
+                this is so freaking cute! the dancing and the lyrics make my heart melt. aaaa sweet dreams <3
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="song-card">
+
+<div class="song-video" data-thumb="images/thumb/thumb2.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb2.png" alt="">
+    </div>
+
+<iframe  src="https://www.youtube.com/embed/OLNaDbIg8F0?si=UYYu7I9Vp_SUDLY7&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 02
+            </div>
+
+            <div class="song-title">
+               Bea C - The Kokak Song
+            </div>
+
+            <div class="song-date">
+                 July 12, 2026
+            </div>
+
+            <div class="song-review">
+              this is super cuteee!! been singing it nonstop this week.<br> KOKAK KOKAK KOKAK KOKAAAAK
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="song-card">
+<div class="song-video" data-thumb="images/thumb/thumb1.png">
+
+    <div class="video-thumbnail" onclick="playVideo(this)">
+        <img src="images/thumb/thumb1.png" alt="">
+    </div>
+
+<iframe src="https://www.youtube.com/embed/j56iINI7We8?si=45T_35u9LDOsjGtd&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="song-info">
+
+            <div class="song-week">
+                WEEK 01
+            </div>
+
+            <div class="song-title">
+               Mark Tuan - Your World
+            </div>
+
+            <div class="song-date">
+                 July 5, 2026
+            </div>
+
+            <div class="song-review">
+             the lyrics sooo soo sweet and beautiful. it fills my entire room with fluffy vibes
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+  </div>
+    </div>
+</div><p id="clock" style="position:absolute; bottom: 2px; right:20px; margin:0;"></p>
+</div>
+</div>
+
+<script>
+function updateClock() {
+  const now = new Date();
+  const time = new Intl.DateTimeFormat("en-PH", {
+    timeZone: "Asia/Manila",
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true
+  }).format(now);document.getElementById("clock").textContent = time;}updateClock(); setInterval(updateClock, 60000); 
+</script>
+
+<script>
+let highestZ = 1;
+document.querySelectorAll(".box").forEach(item => {
+    let offsetX = 0;
+    let offsetY = 0;
+    let isDragging = false;
+    item.addEventListener("mousedown", (e) => {
+        isDragging = true;
+        item.style.zIndex = ++highestZ;
+        offsetX = e.clientX - item.offsetLeft;
+        offsetY = e.clientY - item.offsetTop;
+        e.preventDefault();
+    });
+    document.addEventListener("mousemove", (e) => {
+        if (!isDragging) return;
+        item.style.left = (e.clientX - offsetX) + "px";
+        item.style.top = (e.clientY - offsetY) + "px";
+    });
+
+    document.addEventListener("mouseup", () => {
+        isDragging = false;
+    });
+    const img = item.querySelector("img");
+    if (img) {
+        img.addEventListener("dragstart", (e) => {
+            e.preventDefault();
+        });
+    }
+});
+</script>
+
+<script>
+    document.getElementById("openChat").onclick = function () {
+    document.getElementById("chatPopup").style.display = "block";};
+</script>
+<script>
+function playVideo(thumbnail) {
+    const videoContainer = thumbnail.parentElement;
+    const iframe = videoContainer.querySelector("iframe");
+    let src = iframe.src;
+    if (src.includes("?")) {
+        src += "&autoplay=1";} else {
+        src += "?autoplay=1";}
+    iframe.src = src;
+    thumbnail.remove();}
+</script>
+
+</body>
+</html>
